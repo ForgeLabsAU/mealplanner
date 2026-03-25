@@ -31,6 +31,8 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
+# Next.js uses `.env.local` for local-only secrets, so keep it out of git.
+.env.local
 .env*
 
 # vercel
